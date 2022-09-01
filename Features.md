@@ -1,6 +1,4 @@
-# Job Search Aggregator
-
-## Features
+# Minimum Viable Product
 
 * Get a Job recommendation using the search feature on the website
 * Upload your resume and get a recommendation according to that
