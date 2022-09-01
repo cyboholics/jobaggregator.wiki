@@ -1,0 +1,3 @@
+# Job Search Aggregator
+
+It's hard to find the perfect job for you on the web. There are a lot of websites listing the jobs, but sometimes they contain redundant data and it becomes very hard to distinguish all the openings in the companies. It eats up everyone's precious time. That's why we planned to create a platform for job seekers an all-in-one platform. We scrape the data from all the websites, analyse them, and send it to you as needed.
